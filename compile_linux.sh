@@ -1,0 +1,1 @@
+g++ main.cpp conv.cpp -o FuseMDX2DKM_linux -I.
